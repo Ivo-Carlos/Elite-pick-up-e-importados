@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Elite Pick-up e Importados - Mecânica especializada em caminhonetes e veículos importados em Campo Grande. Motor, Câmbio, Suspensão e mais.">
+    <meta name="keywords" content="Mecânica, Pick-up, Importados, Campo Grande, Amarok, Hilux, S10, RAM, Oficina">
+    <meta property="og:title" content="Elite Pick-up e Importados - Mecânica de Alta Performance">
+    <meta property="og:description" content="40 anos cuidando do que há de mais robusto nas estradas. Agende sua revisão.">
+
+    <title>Elite Pick-up e Importados | Mecânica Especializada</title>
+
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react@18/umd/react.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/react-dom@18/umd/react-dom.production.min.js"></script>
+    <script src="https://resource.trickle.so/vendor_lib/unpkg/@babel/standalone/babel.min.js"></script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://resource.trickle.so/vendor_lib/unpkg/lucide-static@0.516.0/font/lucide.css" rel="stylesheet">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Exo+2:ital,wght@0,100..900;1,100..900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <style type="text/tailwindcss">
+    @layer theme {
+        :root {
+            --primary-orange: #ff6b00; /* Vibrant Orange */
+            --primary-orange-hover: #e65100;
+            --accent-silver: #cbd5e1;
+            --bg-dark: #0a0a0a;
+            --bg-card: #171717;
+            --text-main: #f8fafc;
+            --text-muted: #94a3b8;
+        }
+        .font-tech {
+            font-family: 'Exo 2', sans-serif;
+        }
+        .font-body {
+            font-family: 'Inter', sans-serif;
+        }
+    }
+
+    @layer base {
+        body {
+            @apply bg-[var(--bg-dark)] text-[var(--text-main)] font-body antialiased;
+        }
+        h1, h2, h3, h4, h5, h6 {
+            @apply font-tech;
+        }
+    }
+
+    @layer components {
+        .btn-primary {
+            @apply bg-[var(--primary-orange)] hover:bg-[var(--primary-orange-hover)] text-white font-bold py-3 px-6 rounded-md transition-all duration-300 transform hover:scale-105 shadow-lg shadow-orange-900/20 flex items-center gap-2 justify-center uppercase tracking-wider text-sm;
+        }
+        .btn-outline {
+            @apply border-2 border-[var(--primary-orange)] text-[var(--primary-orange)] hover:bg-[var(--primary-orange)] hover:text-white font-bold py-3 px-6 rounded-md transition-all duration-300 flex items-center gap-2 justify-center uppercase tracking-wider text-sm;
+        }
+        .card-glass {
+            @apply bg-[var(--bg-card)] border border-white/10 backdrop-blur-sm;
+        }
+        .text-gradient {
+            @apply bg-clip-text text-transparent bg-gradient-to-r from-white to-gray-400;
+        }
+        .section-padding {
+            @apply py-20 px-4 md:px-8;
+        }
+    }
+
+    @layer utilities {
+        .text-shadow {
+            text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+        }
+    }
+    </style>
+</head>
+<body>
+    <div id="root"></div>
+    
+    <!-- Components -->
+    <script type="text/babel" src="components/Header.js"></script>
+    <script type="text/babel" src="components/Hero.js"></script>
+    <script type="text/babel" src="components/Services.js"></script>
+    <script type="text/babel" src="components/Specialty.js"></script>
+    <script type="text/babel" src="components/About.js"></script>
+    <script type="text/babel" src="components/Contact.js"></script>
+    <script type="text/babel" src="components/Footer.js"></script>
+    
+    <!-- Main App -->
+    <script type="text/babel" src="app.js"></script>
+</body>
+</html>
